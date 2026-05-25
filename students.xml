@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<students>
+
+    <student>
+        <id>101</id>
+        <name>John Doe</name>
+        <course>Computer Science</course>
+        <year>2</year>
+        <status>active</status>
+    </student>
+
+    <student>
+        <id>102</id>
+        <name>Sarah Kim</name>
+        <course>Information Technology</course>
+        <year>1</year>
+        <status>active</status>
+    </student>
+
+    <student>
+        <id>103</id>
+        <name>Michael Brown</name>
+        <course>Software Engineering</course>
+        <year>3</year>
+        <status>active</status>
+    </student>
+
+    <student>
+        <id>104</id>
+        <name>Grace Wanjiku</name>
+        <course>Cyber Security</course>
+        <year>2</year>
+        <status>active</status>
+    </student>
+
+    <student>
+        <id>105</id>
+        <name>David Ochieng</name>
+        <course>Computer Science</course>
+        <year>1</year>
+        <status>active</status>
+    </student>
+
+<student><id>106</id><name>Peter Patel</name><course>Artificial Intelligence</course><year>3</year><status>deleted</status></student><student><id>106</id><name>Peter Patel</name><course>Engineering</course><year>3</year><status>active</status></student></students>
